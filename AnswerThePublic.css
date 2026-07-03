@@ -92,7 +92,7 @@ body{
 .btn{
 	border: none;
 	border-radius:20px;
-	background: linear-gradient(90deg, #2f63f2 0%, #3949ab 50%, #c16deb 100%);
+	background-image:linear-gradient(to right, blue, purple);
 	box-shadow: 4px 0px 0px 0px rgba(4, 45, 251, 0.85);
 	width:650px;
 	height:130px;
