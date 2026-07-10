@@ -60,9 +60,10 @@ body{
 }
 .para1-line{
 	display:flex;
+    font-size:40px;
 }
 .para{
-	font-size:45px;
+	font-size:44px;
 	font-weight:bold;
 }
 #para1{
@@ -72,8 +73,8 @@ body{
 	margin-top:20px;
 }
 #by{
-	font-size:20px;
-    padding-top:18px;
+	font-size:19px;
+    padding-top:10px;
 	padding-left:10px;
 }
 #np{
@@ -94,10 +95,10 @@ body{
 	border-radius:20px;
 	background-image:linear-gradient(to right, blue, purple);
 	box-shadow: 4px 0px 0px 0px rgba(4, 45, 251, 0.85);
-	width:650px;
+	width:620px;
 	height:130px;
 	margin-top:77px;
-    margin-left:80px;
+    margin-left:90px;
 	color:white;
 	font-size:50px;
 	font-weight:bold;
